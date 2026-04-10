@@ -1,0 +1,36 @@
+# Automation scripts — never commit these
+auto_push.sh
+auto_push.ps1
+
+# Markdown files
+*.md
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Environment & secrets
+.env
+*.env
+
+# Build output
+dist/
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Uploads
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
